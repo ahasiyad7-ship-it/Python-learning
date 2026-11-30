@@ -1,0 +1,13 @@
+age = int(input("Enter your age:"))
+has_id = input("Do you have ID?(YES/NO):")
+
+if(age>=18):
+    if(has_id == "YES"):
+        print("Entry Allowed")
+
+    else:
+        print("ID Required")
+
+else:
+    print("Entry Not Allowed")
+    

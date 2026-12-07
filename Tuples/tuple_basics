@@ -1,0 +1,5 @@
+#create tuple
+
+student = ("Ahasiya",19,"Information Technology")
+
+print(student)
